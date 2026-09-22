@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0 (32) - Liquid Glass and a new Settings window
+_Date: 2026-09-22_
+
+- New Style setting under Settings > Appearance on macOS 26. Liquid Glass makes the whole Station window see-through, over your desktop and other apps. Choose Tint + blur, where you set how see-through the window is and how much it blurs, or Apple's own glass. Standard keeps the previous look, and earlier macOS versions always use it.
+- Under Liquid Glass, cards, status pills, buttons and the terminal render as glass. You can tune the window corners, card material, tone, fill, rim, shadow and corner radius, a light that follows the pointer, the button style and the terminal's opacity. Dark and Light keep separate tuning.
+- Text stays readable on any backdrop. Station raises text contrast to WCAG AA against the worst case, or 7:1 when Increase Contrast is on, and Settings shows the ratios live. Reduce Transparency keeps the glass nearly solid, and Reduce Motion keeps the light still.
+- "Keep Station above other windows" keeps the glass window in front while you work in other apps.
+- Settings is rebuilt as a sidebar of pages: General, Appearance, Language, Dependencies, Terminal, App setup, Access and AI Doctor. Every page uses the same layout, with each setting on the left and its control on the right. Controls that cannot change anything under the current options are disabled, with a note saying why.
+
 ## 1.2.15 (31) - Inspector shows the ambient background
 _Date: 2026-09-16_
 
