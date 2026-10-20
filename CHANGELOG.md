@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.1 (33) - Automatic dependency setup
+_Date: 2026-10-20_
+
+- Station checks project dependencies before startup and automatically installs missing Node packages and supported Python environments. Installation progress appears in the app log and can be cancelled.
+- Workspace apps share one installation, and existing lockfiles keep their pinned versions. Failed or interrupted installations are retried on the next Start in the same Station session.
+- Dependency setup errors explain why startup stopped and keep dependent apps from starting. A successful retry clears the error, including for apps without a health check. Large installation logs stay responsive.
+- Station no longer suggests removing a configured port when it cannot infer a port from the project.
+
 ## 1.3.0 (32) - Liquid Glass and a new Settings window
 _Date: 2026-09-22_
 
