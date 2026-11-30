@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.3.2 (34) - License renewal and launch fixes
+_Date: 2026-11-30_
+
+- A licensed Mac renews its license automatically at launch and every 12 hours. Before, only the Validate license button renewed it, so Station asked for activation again two weeks after activating. A failed renewal keeps the current license.
+- Docker Compose apps added through Discover apps, onboarding or the app editor no longer report a port conflict with the port their own container publishes. Compose apps in existing setups are fixed when the setup is read, and stopping the app stops its containers.
+- Station never offers to stop Docker's own background process as an "external" process on a port conflict.
+- Discover apps finds Python projects that only have `requirements.txt` next to `app.py`, `main.py` or `manage.py`, and runs them from the project's `.venv` so their dependencies are installed before the first start.
+- An app whose URL health check starts failing shows "Health check failed" instead of only dropping from Healthy to Running.
+- An app that exits after it started writes its exit code to its terminal.
+- An app started outside Station after a failed start no longer shows the old failure as a failed health check, and the old troubleshooting card clears.
+- When the trial has ended, the activation sheet says so and has a Close button. A new trial shows 7 days left instead of 6.
+- The Quit Station? panel stays visible when Station is in the background.
+- Banners and the inspector use correct singular and plural forms and leave out zero counts.
+- Card buttons show icons when their titles do not fit, instead of cut-off titles.
+- Station's own menu is now named Apps, and Check for Updates moved to the Station menu. The external-process message no longer assumes iTerm, and a rejected dependency cycle names apps by their display names.
+- With Arabic chosen in Station, the Command Center and Settings are no longer cut off.
+- VoiceOver reads app statuses and names instead of symbol names, and Start, Stop, Restart and Diagnose say which app they act on.
+- Onboarding no longer shows 3000 as the port of a discovered app without a detected port, and the Type row no longer repeats its label.
+
 ## 1.3.1 (33) - Automatic dependency setup
 _Date: 2026-10-20_
 
